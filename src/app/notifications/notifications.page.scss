@@ -1,0 +1,38 @@
+.notifications-content {
+  background: #f4f5f8;
+  padding: 10px;
+}
+
+ion-item {
+  background: white;
+  margin-bottom: 12px;
+  border-radius: 12px;
+  padding: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+ion-item.new {
+  border-left: 5px solid var(--ion-color-primary);
+}
+
+.notif-icon {
+  font-size: 26px;
+  color: var(--ion-color-primary);
+}
+
+h2 {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0;
+}
+
+p {
+  font-size: 14px;
+  color: #666;
+  margin: 4px 0;
+}
+
+small {
+  font-size: 12px;
+  color: #999;
+}

@@ -1,0 +1,46 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-buttons slot="start">
+      <ion-menu-button></ion-menu-button>
+    </ion-buttons>
+    <ion-title>Profile</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="profile-content">
+
+  <!-- Avatar -->
+  <div class="avatar-section">
+    <ion-avatar>
+      <img src="https://i.pravatar.cc/150" />
+    </ion-avatar>
+    <ion-button size="small" fill="outline">Change Avatar</ion-button>
+  </div>
+
+  <!-- User Info -->
+  <ion-card>
+    <ion-card-content>
+      <ion-item>
+        <ion-label>Name</ion-label>
+        <ion-input [value]="user.name" readonly></ion-input>
+      </ion-item>
+
+      <ion-item>
+        <ion-label>Email</ion-label>
+        <ion-input [value]="user.email" readonly></ion-input>
+      </ion-item>
+
+      <ion-item>
+        <ion-label>Role</ion-label>
+        <ion-input [value]="user.role" readonly></ion-input>
+      </ion-item>
+    </ion-card-content>
+  </ion-card>
+
+  <!-- Actions -->
+  <div class="actions">
+    <ion-button expand="block">Edit Profile</ion-button>
+    <ion-button expand="block" color="secondary">Change Password</ion-button>
+  </div>
+
+</ion-content>

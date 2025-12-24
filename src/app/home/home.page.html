@@ -1,0 +1,70 @@
+<!-- Menu Sidebar -->
+ 
+<ion-menu side="start" contentId="main-content">
+  <ion-header>
+    <ion-toolbar color="primary">
+      <ion-title>Menu</ion-title>
+    </ion-toolbar>
+  </ion-header>
+  <ion-content>
+    <ion-list>
+      <ion-item routerLink="/home">
+        <ion-label>Home</ion-label>
+      </ion-item>
+
+      
+
+      <ion-item routerLink="/tasks">
+        <ion-label>Tasks</ion-label>
+      </ion-item>
+      <ion-item routerLink="/notifications">
+        <ion-label>Notifications</ion-label>
+      </ion-item>
+      <ion-item routerLink="/messaging">
+        <ion-label>Messaging</ion-label>
+        
+      </ion-item>
+      <ion-item routerLink="/profile">
+        <ion-label>Profile</ion-label>
+      </ion-item>
+      
+      <ion-item>
+        <ion-label>Logout</ion-label>
+      </ion-item>
+    </ion-list>
+  </ion-content>
+</ion-menu>
+
+<!-- Main Content -->
+<ion-content id="main-content" class="home-content">
+
+  <!-- Header -->
+  <ion-header>
+    <ion-toolbar color="primary">
+      <ion-buttons slot="start">
+        <ion-menu-button></ion-menu-button>
+      </ion-buttons>
+      <ion-title>Welcome, Ahmed 👋</ion-title>
+    </ion-toolbar>
+  </ion-header>
+
+  <!-- Cards Stats -->
+  <div class="cards-container">
+    <ion-card *ngFor="let stat of stats">
+      <ion-card-header>
+        <ion-card-title>{{ stat.title }}</ion-card-title>
+      </ion-card-header>
+      <ion-card-content>
+        <h2>{{ stat.value }}</h2>
+        <ion-progress-bar [value]="progress"></ion-progress-bar>
+      </ion-card-content>
+    </ion-card>
+  </div>
+
+  <!-- Action Buttons -->
+  <div class="buttons-container">
+    <ion-button expand="block" routerLink="/tasks">Go to Tasks</ion-button>
+    <ion-button expand="block" color="secondary" routerLink="/notifications">View Notifications</ion-button>
+  </div>
+
+</ion-content>

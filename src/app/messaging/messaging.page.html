@@ -1,0 +1,43 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-buttons slot="start">
+      <ion-menu-button></ion-menu-button>
+    </ion-buttons>
+    <ion-title>Chat with Admin</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="chat-content">
+
+  <div class="messages-container">
+    <div
+      *ngFor="let msg of messages"
+      class="message"
+      [class.user]="msg.sender === 'user'"
+      [class.admin]="msg.sender === 'admin'"
+    >
+      <div class="avatar">
+        {{ msg.sender === 'admin' ? 'A' : 'U' }}
+      </div>
+
+      <div class="bubble">
+        <p>{{ msg.text }}</p>
+        <span class="time">{{ msg.time }}</span>
+      </div>
+    </div>
+  </div>
+
+</ion-content>
+
+<!-- Input fixe en bas -->
+<div class="chat-input">
+  <ion-input
+    placeholder="Type your message..."
+    [(ngModel)]="newMessage"
+    (keyup.enter)="sendMessage()"
+  ></ion-input>
+
+  <ion-button (click)="sendMessage()" shape="round">Send
+    <ion-icon name="send-outline"></ion-icon>
+  </ion-button>
+</div>

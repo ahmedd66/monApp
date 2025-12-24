@@ -1,0 +1,47 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-buttons slot="start">
+      <ion-menu-button></ion-menu-button>
+    </ion-buttons>
+    <ion-title>My Tasks</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="tasks-content">
+
+  <ion-card
+    class="task-card"
+    *ngFor="let task of tasks"
+    (click)="null">
+
+    <ion-card-header>
+      <div class="task-header">
+        <ion-card-title>{{ task.title }}</ion-card-title>
+        <ion-badge
+          [color]="
+            task.status === 'Completed' ? 'success' :
+            task.status === 'In Progress' ? 'warning' : 'medium'
+          ">
+          {{ task.status }}
+        </ion-badge>
+      </div>
+    </ion-card-header>
+
+    <ion-card-content>
+      <p class="task-desc">
+        {{ task.description }}
+      </p>
+
+      <ion-progress-bar
+        [value]="task.progress"
+        color="primary">
+      </ion-progress-bar>
+
+      <small class="progress-text">
+        {{ task.progress * 100 }}% completed
+      </small>
+    </ion-card-content>
+
+  </ion-card>
+
+</ion-content>

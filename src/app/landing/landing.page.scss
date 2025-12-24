@@ -1,0 +1,56 @@
+.landing {
+  --background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+/* IMAGE SECTION */
+.image-container {
+  flex: 5;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  padding-top: 24px;
+}
+
+.image-container img {
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+  object-fit: contain;
+}
+
+/* TEXT SECTION */
+.text-container {
+  flex: 3;
+  padding: 0 24px;
+  text-align: center;
+}
+
+.text-container h1 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: #111827;
+}
+
+.text-container p {
+  font-size: 16px;
+  color: #6b7280;
+  line-height: 1.5;
+}
+
+/* BUTTON SECTION */
+.button-container {
+  flex: 2;
+  padding: 24px;
+}
+
+ion-button {
+  --background: #111827;
+  --border-radius: 14px;
+  height: 54px;
+  font-size: 16px;
+  font-weight: 600;
+}

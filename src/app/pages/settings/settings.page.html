@@ -1,0 +1,58 @@
+<!-- Sidebar Menu -->
+<ion-menu side="start" contentId="main-content">
+  <ion-header>
+    <ion-toolbar color="primary">
+      <ion-title>Menu</ion-title>
+    </ion-toolbar>
+  </ion-header>
+  <ion-content>
+    <ion-list>
+      <ion-item routerLink="/home"><ion-label>Home</ion-label></ion-item>
+      <ion-item routerLink="/tasks"><ion-label>Tasks</ion-label></ion-item>
+      <ion-item routerLink="/notifications"><ion-label>Notifications</ion-label></ion-item>
+      <ion-item routerLink="/messaging"><ion-label>Messaging</ion-label></ion-item>
+      <ion-item routerLink="/profile"><ion-label>Profile</ion-label></ion-item>
+      <ion-item routerLink="/settings"><ion-label>Settings</ion-label></ion-item>
+    </ion-list>
+  </ion-content>
+</ion-menu>
+
+<!-- Main Content -->
+<ion-content id="main-content" class="settings-content">
+
+  <!-- Header -->
+  <ion-header>
+    <ion-toolbar color="primary">
+      <ion-buttons slot="start"><ion-menu-button></ion-menu-button></ion-buttons>
+      <ion-title>Settings</ion-title>
+    </ion-toolbar>
+  </ion-header>
+
+  <!-- Preferences Section -->
+  <ion-card>
+    <ion-card-header>
+      <ion-card-title>Preferences</ion-card-title>
+    </ion-card-header>
+    <ion-card-content>
+      <ion-item>
+        <ion-label>Dark Mode</ion-label>
+        <ion-toggle slot="end" [(ngModel)]="darkMode" (ionChange)="toggleDarkMode()"></ion-toggle>
+      </ion-item>
+      <ion-item>
+        <ion-label>Notifications</ion-label>
+        <ion-toggle slot="end" [(ngModel)]="notifications"></ion-toggle>
+      </ion-item>
+    </ion-card-content>
+  </ion-card>
+
+  <!-- Logout Section -->
+  <ion-card>
+    <ion-card-header>
+      <ion-card-title>Account</ion-card-title>
+    </ion-card-header>
+    <ion-card-content>
+      <ion-button expand="block" color="danger" (click)="logout()">Logout</ion-button>
+    </ion-card-content>
+  </ion-card>
+
+</ion-content>
